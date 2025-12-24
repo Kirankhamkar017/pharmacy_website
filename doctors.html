@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doctors Appointment</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+      /* Theme Colors */
+      :root {
+        --color-light: #f0f4f8; /* Light grayish-blue for background */
+        --color-secondary-light: #004d40; /* Soft teal for accents */
+        --color-accent: #009688; /* Strong teal for main elements */
+        --color-dark: #004d40; /* Dark teal for text */
+      }
+
+      /* General Styles */
+      body {
+        font-family: "Andika", sans-serif;
+        background-color: var(--color-light);
+        color: var(--color-dark);
+        margin: 0;
+        padding: 20px;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        color: var(--color-accent);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      section {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+      }
+
+      h2 {
+        color: var(--color-secondary-light);
+      }
+
+      .doctor-profile {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+      }
+
+      .doctor-profile img {
+        border-radius: 50%;
+        width: 80px;
+        height: 80px;
+        margin-right: 15px;
+      }
+
+      .doctor-details {
+        flex-grow: 1;
+      }
+
+      .doctor-details h3 {
+        margin: 0;
+        color: var(--color-accent);
+      }
+
+      .doctor-details p {
+        margin: 5px 0;
+      }
+
+      .book-appointment-button {
+        background-color: var(--color-accent);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        text-decoration: none; /* Remove underline from link */
+        display: inline-block; /* Make it behave like a button */
+      }
+
+      .book-appointment-button:hover {
+        background-color: var(--color-secondary-light);
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Book a Doctor's Appointment</h1>
+    </header>
+
+    <main>
+      <section id="doctors">
+        <h2>Available Doctors</h2>
+
+        <div class="doctor-profile">
+          <img src="drpro.webp" alt="Doctor 1" />
+          <div class="doctor-details">
+            <h3>Dr. Jane </h3>
+            <p>Specialty: General Practitioner</p>
+            <p>Experience: 10 years</p>
+            <a href="#" class="book-appointment-button">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-profile">
+          <img src="drpro.webp" alt="Doctor 2" />
+          <div class="doctor-details">
+            <h3>Dr. John </h3>
+            <p>Specialty: Pediatrician</p>
+            <p>Experience: 8 years</p>
+            <a href="#" class="book-appointment-button">Book Appointment</a>
+          </div>
+        </div>
+
+        <div class="doctor-profile">
+          <img src="drpro.webp" alt="Doctor 3" />
+          <div class="doctor-details">
+            <h3>Dr. Emily </h3>
+            <p>Specialty: Dermatologist</p>
+            <p>Experience: 5 years</p>
+            <a href="#" class="book-appointment-button">Book Appointment</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

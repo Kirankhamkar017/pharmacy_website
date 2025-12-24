@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Services</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+      /* Theme Colors */
+      :root {
+        --color-light: #f0f4f8; /* Light grayish-blue for background */
+        --color-secondary-light: #004d40; /* Soft teal for accents */
+        --color-accent: #009688; /* Strong teal for main elements */
+        --color-dark: #004d40; /* Dark teal for text */
+      }
+
+      /* General Styles */
+      body {
+        font-family: "Andika", sans-serif;
+        background-color: var(--color-light);
+        color: var(--color-dark);
+        margin: 0;
+        padding: 20px;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        color: var(--color-accent);
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      section {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+      }
+
+      h2 {
+        color: var(--color-secondary-light);
+      }
+
+      label {
+        display: block;
+        margin: 10px 0 5px;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="date"],
+      textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        margin-bottom: 15px;
+      }
+
+      button {
+        background-color: var(--color-accent);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      button:hover {
+        background-color: var(--color-secondary-light);
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to Our Online Services</h1>
+    </header>
+
+    <main>
+      <section id="payment">
+        <h2>Online Payment</h2>
+        <form action="/submit-payment" method="POST">
+          <label for="card-number">Card Number:</label>
+          <input type="text" id="card-number" name="card-number" required />
+
+          <label for="expiry-date">Expiry Date:</label>
+          <input type="text" id="expiry-date" name="expiry-date" required />
+
+          <label for="cvv">CVV:</label>
+          <input type="text" id="cvv" name="cvv" required />
+
+          <button type="submit">Pay Now</button>
+        </form>
+      </section>
+
+      <section id="consultation">
+        <h2>Medical Consultation</h2>
+        <form action="/book-consultation" method="POST">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <button type="submit">Request Consultation</button>
+        </form>
+      </section>
+
+      <section id="delivery">
+        <h2>Delivery Services</h2>
+        <form action="/request-delivery" method="POST">
+          <label for="address">Delivery Address:</label>
+          <input type="text" id="address" name="address" required />
+
+          <label for="delivery-date">Preferred Delivery Date:</label>
+          <input type="date" id="delivery-date" name="delivery-date" required />
+
+          <button type="submit">Request Delivery</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
